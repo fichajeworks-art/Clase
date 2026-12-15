@@ -1,0 +1,5 @@
+Firmware = ""Software grabado habitualmente en un chip que no se puede modificar, el firmware de un ordenador""
+
+ROM (Read Only Memory) = tipo de memoria de solo lectura por lo tanto no se puede modificar ni borrar (No es volátil) 
+
+CMOS -Chip que es alimentado por la Pila, 
